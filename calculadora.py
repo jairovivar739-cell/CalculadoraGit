@@ -8,3 +8,5 @@ print("Resultado:", num1 + num2)
 print("Multiplicación:", num1 * num2)
 
 print("Resta:", num1 - num2)
+
+print("División:", num1 / num2)
